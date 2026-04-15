@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Fichamento Acadêmico",
+  "description": "Uma ferramenta para organizar e gerenciar fichamentos acadêmicos, citações e referências bibliográficas.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
